@@ -1,0 +1,23 @@
+{
+  "game_id": 4739241,
+  "source": "365scores",
+  "stats_complete": false,
+  "stats_derived": false,
+  "competition_id": 42,
+  "competition_name": "ישראל, ליגת העל",
+  "round": 17,
+  "start_time": "2027-01-04T20:30:00+02:00",
+  "status_text": "נדחה",
+  "final": true,
+  "venue": "בלומפילד",
+  "is_home": true,
+  "opponent": "מכבי תל אביב",
+  "team_score": null,
+  "opponent_score": null,
+  "result": null,
+  "team_clean_sheet": null,
+  "own_goals_for": 0,
+  "players": [],
+  "missing": [],
+  "events": []
+}
